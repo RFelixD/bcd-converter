@@ -1,0 +1,15 @@
+version: "0.1.0"
+description: "Lightweight header-only library to convert unsigned integers to packed BCD"
+license: "MIT"
+url: "https://github.com/RFelixD/bcd-converter"
+dependencies:
+  idf: ">=4.1.0"
+tags:
+  - bcd
+  - converter
+  - header-only
+files:
+  exclude:
+    - "build/**"
+    - ".vscode/**"
+    - ".git/**"
