@@ -1,4 +1,4 @@
-version: "0.1.0"
+version: "1.0.0"
 description: "Lightweight header-only library to convert unsigned integers to packed BCD"
 license: "MIT"
 url: "https://github.com/RFelixD/bcd-converter"
